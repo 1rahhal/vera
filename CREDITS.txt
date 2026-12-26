@@ -1,0 +1,17 @@
+Vera is built with the work of others:
+
+Electron                         MIT License            LICENSE.electron.txt
+Chromium and its parts           various                LICENSES.chromium.html
+sherpa-onnx                      Apache License 2.0     https://github.com/k2-fsa/sherpa-onnx/blob/master/LICENSE
+ONNX Runtime                     MIT License            https://github.com/microsoft/onnxruntime/blob/main/LICENSE
+qrcode-generator                 MIT License            Copyright (c) 2009 Kazuhiko Arase, http://www.d-project.com/
+Archivo, Inter, IBM Plex Mono    SIL Open Font License 1.1, https://openfontlicense.org
+Microsoft Visual C++ runtime     (c) Microsoft Corporation
+
+Fetched only when you use them, from where their makers publish them:
+
+Claude Code (Anthropic), Codex (OpenAI), OpenCode: each under its own terms.
+Dictation model: Parakeet TDT 0.6B v3 by NVIDIA, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+  converted to ONNX and made smaller (int8) by the sherpa-onnx project.
+
+Claude is a trademark of Anthropic. ChatGPT and GPT are trademarks of OpenAI. Vera is not made by or connected to either of them.
